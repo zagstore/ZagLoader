@@ -11,7 +11,8 @@
 
 [![Latest release](https://img.shields.io/github/v/release/zagstore/ZagLoader?label=latest&color=4777f8&style=flat-square)](https://github.com/zagstore/ZagLoader/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%202004%2B%20x64-0f1729?style=flat-square)](https://zagloader.zagstore.app/)
-[![macOS](https://img.shields.io/badge/macOS-13%2B-0f1729?style=flat-square&logo=apple&logoColor=white)](https://zagloader.zagstore.app/)
+[![macOS](https://img.shields.io/badge/macOS-13%2B%20Apple%20Silicon%20%26%20Intel-0f1729?style=flat-square&logo=apple&logoColor=white)](https://zagloader.zagstore.app/)
+[![Zag Store Beta: 1.1.0 Beta 2 (Build 15)](https://img.shields.io/badge/Zag%20Store%20beta-1.1.0%20Beta%202%20%28Build%2015%29-e35cd6?style=flat-square)](https://github.com/zagstore/zag-store-releases/releases/tag/v1.1.0-beta.2)
 [![Apple ID signing](https://img.shields.io/badge/signing-Apple%20ID-bc44e5?style=flat-square)](#your-signing-identity)
 
 [**Website**](https://zagloader.zagstore.app/) &nbsp;·&nbsp; [Zag Store](https://github.com/zagstore/ZagStore) &nbsp;·&nbsp; [What's new](https://github.com/zagstore/ZagLoader/releases/latest) &nbsp;·&nbsp; [Discord](https://discord.zagstore.app/)
@@ -46,6 +47,9 @@
 **Your device. Your apps.** Zag Loader brings Apple ID signing, device discovery and app installation together in a native desktop companion for **iPhone, iPad and Apple TV**, now on **Windows and Mac**. Install the latest authenticated Zag Store release on your iPhone or iPad, or bring your own compatible IPA.
 
 **New in [1.2.1 (6)](https://github.com/zagstore/ZagLoader/releases/tag/v1.2.1):** Zag Loader for Windows, as an installer and a portable package. Native local Anisette and integrated Apple ID management on both platforms, 40 bundled languages and verified translation updates. [Release notes →](releases/1.2.1.md)
+
+> [!IMPORTANT]
+> **Choose the Beta release channel and install [Zag Store 1.1.0 Beta 2 (Build 15)](https://github.com/zagstore/zag-store-releases/releases/tag/v1.1.0-beta.2).** Beta 2 brings the streamlined Signing Setup: Zag Loader installs Zag Store and hands over your Apple ID signing identity and the device pairing in one guided flow, and an interrupted setup can be resumed without reinstalling. Select **Beta** in Zag Loader's release channel picker (Stable, Beta, Nightly) before you install.
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zloader-windows-dark.png">
@@ -90,13 +94,13 @@ Choose your Apple ID and complete any required Apple verification.
 
 **03 · Install**
 
-Install the latest Zag Store release on iPhone or iPad, or select a compatible IPA for your chosen device.
+Choose the Beta channel and install Zag Store 1.1.0 Beta 2 (Build 15) on iPhone or iPad, then follow the Signing Setup prompts. Or select a compatible IPA for your chosen device.
 
 </td>
 </tr>
 </table>
 
-With supported Signing Setup handoff, Zag Store can receive your Apple ID signing setup from Loader and continue on your device.
+**Signing Setup** continues straight after installation. Zag Loader transfers your Apple ID signing identity and the device pairing to Zag Store, with progress for each stage. If setup is interrupted, Zag Store explains what happened and you can resume Signing Setup from Zag Loader, without reinstalling Zag Store. Signing Setup in this form needs Zag Store 1.1.0 Beta 2 (Build 15) or later.
 
 [Installation guide →](https://zagloader.zagstore.app/#getting-started)
 
@@ -125,7 +129,7 @@ With supported Signing Setup handoff, Zag Store can receive your Apple ID signin
 
 - **Multiple remembered Apple IDs.** Choose which account each installation uses.
 - **Native local Anisette.** Apple authentication runs on your computer, on Windows and Mac, without a public Anisette server.
-- **Signing Setup handoff.** Transfer supported Apple ID signing setup to Zag Store during installation.
+- **Signing Setup.** Install Zag Store and transfer your signing identity and device pairing to it in one flow, with setup recovery and Resume Signing Setup.
 - **App IDs and certificates.** Manage your signing resources and install compatible custom IPAs.
 
 Apple's account verification, signing limits and device requirements still apply. Zag Loader does not remove iOS, iPadOS or tvOS signature or provisioning checks.
