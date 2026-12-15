@@ -1,0 +1,359 @@
+# Registry crates compiled into the Zag Loader 1.2.1 native helpers (native-usb, native-tvos, modern-pairing-probe), from their Cargo.lock files.
+# Licence as declared by each crate. Full licence texts are in each crate's published source.
+crate	version	licence	used_by
+adler2	2.0.1	0BSD OR MIT OR Apache-2.0	native-tvos,native-usb
+aead	0.5.2	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+aes	0.8.4	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+aes-gcm	0.10.3	Apache-2.0 OR MIT	native-tvos
+android_system_properties	0.1.5	MIT/Apache-2.0	native-tvos
+android_system_properties	0.1.6	MIT OR Apache-2.0	native-usb
+android_system_properties	0.1.7	MIT OR Apache-2.0	modern-pairing-probe
+async-channel	2.5.0	Apache-2.0 OR MIT	native-tvos
+async-compression	0.4.50	MIT OR Apache-2.0	native-tvos
+async-compression	0.4.54	MIT OR Apache-2.0	native-usb
+async-stream	0.3.6	MIT	modern-pairing-probe,native-tvos
+async-stream-impl	0.3.6	MIT	modern-pairing-probe,native-tvos
+async-task	4.7.1	Apache-2.0 OR MIT	native-tvos
+async_zip	0.0.18	MIT	native-tvos,native-usb
+atomic-waker	1.1.2	Apache-2.0 OR MIT	native-tvos
+autocfg	1.5.1	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+aws-lc-rs	1.18.1	ISC AND (Apache-2.0 OR ISC)	native-tvos
+aws-lc-rs	1.19.0	ISC AND (Apache-2.0 OR ISC)	modern-pairing-probe,native-usb
+aws-lc-sys	0.45.0	ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)	native-tvos
+aws-lc-sys	0.47.0	ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)	modern-pairing-probe,native-usb
+base16ct	0.2.0	Apache-2.0 OR MIT	native-tvos
+base64	0.21.7	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+base64	0.22.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+base64	0.23.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+base64ct	1.8.3	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+bitflags	2.13.2	MIT OR Apache-2.0	native-tvos
+block-buffer	0.10.4	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+block-padding	0.3.3	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+blocking	1.6.2	Apache-2.0 OR MIT	native-tvos
+bumpalo	3.20.2	MIT OR Apache-2.0	native-tvos
+bumpalo	3.20.4	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+byteorder	1.5.0	Unlicense OR MIT	native-tvos
+bytes	1.12.1	MIT	native-tvos
+bytes	1.12.2	MIT	modern-pairing-probe,native-usb
+c2rust-bitfields	0.21.0	BSD-3-Clause	native-tvos
+c2rust-bitfields-derive	0.21.0	BSD-3-Clause	native-tvos
+cbc	0.1.2	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+cc	1.12.0	MIT OR Apache-2.0	native-usb
+cc	1.13.0	MIT OR Apache-2.0	modern-pairing-probe
+cc	1.5.1	MIT OR Apache-2.0	native-tvos
+cfg-if	1.0.5	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+cfg_aliases	0.2.1	MIT	native-tvos
+chacha20	0.10.2	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+chacha20	0.9.1	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos
+chacha20poly1305	0.10.1	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos
+chrono	0.4.45	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+cipher	0.4.4	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+cmake	0.1.58	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+compression-codecs	0.4.45	MIT OR Apache-2.0	native-tvos
+compression-codecs	0.4.49	MIT OR Apache-2.0	native-usb
+compression-core	0.4.33	MIT OR Apache-2.0	native-tvos
+compression-core	0.4.34	MIT OR Apache-2.0	native-usb
+concurrent-queue	2.5.0	Apache-2.0 OR MIT	native-tvos
+const-oid	0.9.6	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+core-foundation	0.10.1	MIT OR Apache-2.0	native-tvos
+core-foundation-sys	0.8.7	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+core_detect	1.0.0	MIT/Apache-2.0	native-tvos
+cpufeatures	0.2.17	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+cpufeatures	0.3.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+crc32fast	1.5.2	MIT OR Apache-2.0	native-tvos
+crc32fast	1.5.6	MIT OR Apache-2.0	native-usb
+crossbeam-utils	0.8.21	MIT OR Apache-2.0	native-tvos
+crypto-bigint	0.5.5	Apache-2.0 OR MIT	native-tvos
+crypto-common	0.1.7	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+ctr	0.9.2	MIT OR Apache-2.0	native-tvos
+curve25519-dalek	4.1.3	BSD-3-Clause	modern-pairing-probe,native-tvos
+curve25519-dalek-derive	0.1.1	MIT/Apache-2.0	modern-pairing-probe,native-tvos
+der	0.7.10	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+der_derive	0.7.3	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+deranged	0.5.8	MIT OR Apache-2.0	native-tvos
+deranged	0.5.9	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+digest	0.10.7	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+dunce	1.0.5	CC0-1.0 OR MIT-0 OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+ecdsa	0.16.9	Apache-2.0 OR MIT	native-tvos
+ed25519	2.2.3	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos
+ed25519-dalek	2.2.0	BSD-3-Clause	modern-pairing-probe,native-tvos
+elliptic-curve	0.13.8	Apache-2.0 OR MIT	native-tvos
+encoding_rs	0.8.44	(Apache-2.0 OR MIT) AND BSD-3-Clause	native-tvos
+equivalent	1.0.2	Apache-2.0 OR MIT	native-tvos
+equivalent	1.0.3	Apache-2.0 OR MIT	modern-pairing-probe,native-usb
+errno	0.3.14	MIT OR Apache-2.0	native-tvos
+event-listener	5.4.1	Apache-2.0 OR MIT	native-tvos
+event-listener-strategy	0.5.4	Apache-2.0 OR MIT	native-tvos
+fastrand	2.5.0	Apache-2.0 OR MIT	native-tvos,native-usb
+ff	0.13.1	MIT/Apache-2.0	native-tvos
+fiat-crypto	0.2.9	MIT OR Apache-2.0 OR BSD-1-Clause	modern-pairing-probe,native-tvos
+find-msvc-tools	0.1.14	MIT OR Apache-2.0	native-tvos
+find-msvc-tools	0.1.16	MIT OR Apache-2.0	native-usb
+find-msvc-tools	0.1.17	MIT OR Apache-2.0	modern-pairing-probe
+flagset	0.4.7	Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+flate2	1.1.10	MIT OR Apache-2.0	native-tvos
+flate2	1.1.11	MIT OR Apache-2.0	native-usb
+flume	0.11.1	Apache-2.0/MIT	native-tvos
+flume	0.12.0	Apache-2.0/MIT	native-tvos
+foreign-types	0.3.2	MIT/Apache-2.0	native-tvos
+foreign-types-shared	0.1.1	MIT/Apache-2.0	native-tvos
+fs_extra	1.3.0	MIT	modern-pairing-probe,native-tvos,native-usb
+futures	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+futures-channel	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+futures-core	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+futures-executor	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+futures-io	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+futures-lite	2.6.1	Apache-2.0 OR MIT	native-tvos,native-usb
+futures-macro	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+futures-sink	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+futures-task	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+futures-util	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+generic-array	0.14.7	MIT	modern-pairing-probe,native-tvos,native-usb
+getifaddrs	0.6.0	MIT OR Apache-2.0	native-tvos
+getrandom	0.2.17	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+getrandom	0.3.4	MIT OR Apache-2.0	native-tvos
+getrandom	0.4.3	MIT OR Apache-2.0	native-tvos,native-usb
+getrandom	0.4.4	MIT OR Apache-2.0	modern-pairing-probe
+ghash	0.5.1	Apache-2.0 OR MIT	native-tvos
+group	0.13.0	MIT/Apache-2.0	native-tvos
+hashbrown	0.17.1	MIT OR Apache-2.0	native-tvos
+hashbrown	0.17.2	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+hkdf	0.12.4	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+hmac	0.12.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+iana-time-zone	0.1.65	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+iana-time-zone-haiku	0.1.2	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+idevice	0.1.68	MIT (pinned git source)	modern-pairing-probe
+idevice-srp	0.6.0	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+if-addrs	0.15.0	MIT OR BSD-3-Clause	native-tvos
+indexmap	2.14.2	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+inout	0.1.4	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+ipnet	2.12.2	MIT OR Apache-2.0	native-tvos
+itoa	1.0.18	MIT OR Apache-2.0	native-tvos
+itoa	1.0.19	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+jktcp	0.1.7	MIT	native-tvos
+jobserver	0.1.35	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+js-sys	0.3.107	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+js-sys	0.3.91	MIT OR Apache-2.0	native-tvos
+lazy_static	1.5.0	MIT OR Apache-2.0	native-tvos
+lazy_static	1.5.1	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+libc	0.2.189	MIT OR Apache-2.0	native-tvos
+libc	0.2.191	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+libloading	0.9.0	ISC	native-tvos
+libm	0.2.16	MIT	modern-pairing-probe,native-tvos,native-usb
+lock_api	0.4.14	MIT OR Apache-2.0	native-tvos
+log	0.4.35	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+md-5	0.10.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+mdns-sd	0.19.2	Apache-2.0 OR MIT	native-tvos
+memchr	2.8.3	Unlicense OR MIT	native-tvos,native-usb
+memchr	2.8.4	Unlicense OR MIT	modern-pairing-probe
+memoffset	0.9.1	MIT	native-tvos
+miniz_oxide	0.9.1	MIT OR Zlib OR Apache-2.0	native-tvos,native-usb
+mio	1.2.3	MIT	native-tvos
+mio	1.2.5	MIT	modern-pairing-probe,native-usb
+multiversion_no_op	1.0.0	Apache-2.0 OR MIT	native-tvos
+netconfig-rs	0.1.6	MIT	native-tvos
+netlink-packet-core	0.8.1	MIT	native-tvos
+netlink-packet-route	0.25.1	MIT	native-tvos
+netlink-packet-route	0.28.0	MIT	native-tvos
+netlink-sys	0.8.8	MIT	native-tvos
+nix	0.30.1	MIT	native-tvos
+nix	0.31.2	MIT	native-tvos
+ns-keyed-archive	0.1.5	MIT OR Apache-2.0	native-tvos
+nskeyedarchiver_converter	0.1.3	MIT OR Apache-2.0	native-tvos
+num-bigint	0.4.8	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+num-bigint-dig	0.8.6	MIT/Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+num-conv	0.2.2	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+num-integer	0.1.47	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+num-iter	0.1.46	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+num-traits	0.2.19	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+obfstr	0.4.4	MIT	native-tvos
+once_cell	1.21.4	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+opaque-debug	0.3.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+openssl	0.10.82	Apache-2.0	native-tvos
+openssl-macros	0.1.1	MIT/Apache-2.0	native-tvos
+openssl-sys	0.9.118	MIT	native-tvos
+p256	0.13.2	Apache-2.0 OR MIT	native-tvos
+p384	0.13.1	Apache-2.0 OR MIT	native-tvos
+parking	2.2.1	Apache-2.0 OR MIT	native-tvos,native-usb
+parking_lot	0.12.5	MIT OR Apache-2.0	native-tvos
+parking_lot_core	0.9.12	MIT OR Apache-2.0	native-tvos
+paste	1.0.15	MIT OR Apache-2.0	native-tvos
+pem-rfc7468	0.7.0	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+pin-project	1.1.13	Apache-2.0 OR MIT	native-tvos
+pin-project	1.2.0	Apache-2.0 OR MIT	native-usb
+pin-project-internal	1.1.13	Apache-2.0 OR MIT	native-tvos
+pin-project-internal	1.2.0	Apache-2.0 OR MIT	native-usb
+pin-project-lite	0.2.17	Apache-2.0 OR MIT	native-tvos
+pin-project-lite	0.2.18	Apache-2.0 OR MIT	native-usb
+pin-project-lite	0.2.19	Apache-2.0 OR MIT	modern-pairing-probe
+pin-utils	0.1.0	MIT OR Apache-2.0	native-tvos
+piper	0.2.5	MIT OR Apache-2.0	native-tvos
+pkcs1	0.7.5	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+pkcs5	0.7.1	Apache-2.0 OR MIT	native-tvos
+pkcs8	0.10.2	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+pkg-config	0.3.34	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+plist	1.10.1	MIT	native-tvos
+plist	1.10.5	MIT	modern-pairing-probe,native-usb
+plist-macro	0.1.6	MIT	modern-pairing-probe,native-tvos,native-usb
+poly1305	0.8.0	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos
+polyval	0.6.2	Apache-2.0 OR MIT	native-tvos
+powerfmt	0.2.0	MIT OR Apache-2.0	native-tvos
+powerfmt	0.2.1	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+ppv-lite86	0.2.21	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+primeorder	0.13.6	Apache-2.0 OR MIT	native-tvos
+proc-macro2	1.0.107	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+quick-xml	0.42.0	MIT	modern-pairing-probe,native-tvos,native-usb
+quote	1.0.47	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+r-efi	5.3.0	MIT OR Apache-2.0 OR LGPL-2.1-or-later	native-tvos
+r-efi	6.0.0	MIT OR Apache-2.0 OR LGPL-2.1-or-later	native-tvos,native-usb
+r-efi	7.2.0	MIT OR Apache-2.0 OR LGPL-2.1-or-later	modern-pairing-probe
+rand	0.10.3	MIT OR Apache-2.0	native-tvos
+rand	0.10.4	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+rand	0.8.8	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+rand	0.9.5	MIT OR Apache-2.0	native-tvos
+rand_chacha	0.3.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+rand_chacha	0.9.0	MIT OR Apache-2.0	native-tvos
+rand_core	0.10.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+rand_core	0.6.4	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+rand_core	0.9.5	MIT OR Apache-2.0	native-tvos
+redox_syscall	0.5.18	MIT	native-tvos
+rfc6979	0.4.0	Apache-2.0 OR MIT	native-tvos
+ring	0.17.14	Apache-2.0 AND ISC	modern-pairing-probe,native-tvos,native-usb
+route_manager	0.2.11	Apache-2.0	native-tvos
+rsa	0.9.10	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+rustc_version	0.4.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+rustls	0.23.45	Apache-2.0 OR ISC OR MIT	native-tvos
+rustls	0.23.46	Apache-2.0 OR ISC OR MIT	native-usb
+rustls	0.23.48	Apache-2.0 OR ISC OR MIT	modern-pairing-probe
+rustls-pki-types	1.15.1	MIT OR Apache-2.0	native-tvos
+rustls-pki-types	1.16.0	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+rustls-rustcrypto	0.0.2-alpha	MIT OR Apache-2.0	native-tvos
+rustls-webpki	0.102.8	ISC	native-tvos
+rustls-webpki	0.103.15	ISC	native-tvos
+rustls-webpki	0.103.17	ISC	modern-pairing-probe,native-usb
+rustversion	1.0.23	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+scopeguard	1.2.0	MIT OR Apache-2.0	native-tvos
+sec1	0.7.3	Apache-2.0 OR MIT	native-tvos
+security-framework	3.7.0	MIT OR Apache-2.0	native-tvos
+security-framework-sys	2.17.0	MIT OR Apache-2.0	native-tvos
+semver	1.0.28	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+serde	1.0.229	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+serde_core	1.0.229	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+serde_derive	1.0.229	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+serde_json	1.0.151	MIT OR Apache-2.0	native-tvos
+serde_json	1.0.154	MIT OR Apache-2.0	native-usb
+serde_json	1.0.157	MIT OR Apache-2.0	modern-pairing-probe
+sha1	0.10.7	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+sha2	0.10.9	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+shlex	2.0.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+signal-hook-registry	1.4.8	MIT OR Apache-2.0	native-tvos
+signature	2.2.0	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+simd-adler32	0.3.10	MIT	native-tvos,native-usb
+simdutf8	0.1.5	MIT OR Apache-2.0	native-tvos
+siphasher	1.0.4	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+slab	0.4.12	MIT	modern-pairing-probe,native-tvos,native-usb
+smallvec	1.16.2	MIT OR Apache-2.0	native-tvos
+smallvec	1.16.6	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+socket-pktinfo	0.3.2	MIT	native-tvos
+socket2	0.6.5	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+spin	0.9.9	MIT	modern-pairing-probe,native-tvos,native-usb
+spki	0.7.3	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+subtle	2.6.1	BSD-3-Clause	modern-pairing-probe,native-tvos,native-usb
+syn	2.0.119	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+syn	3.0.10	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+syn	3.0.6	MIT OR Apache-2.0	native-tvos
+system-configuration-sys	0.6.0	MIT OR Apache-2.0	native-tvos
+thiserror	2.0.21	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+thiserror-impl	2.0.21	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+time	0.3.55	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+time-core	0.1.9	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+time-macros	0.2.32	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+tls_codec	0.4.2	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+tls_codec_derive	0.4.2	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+tokio	1.53.1	MIT	native-tvos
+tokio	1.54.1	MIT	modern-pairing-probe,native-usb
+tokio-macros	2.7.2	MIT	modern-pairing-probe,native-tvos,native-usb
+tokio-openssl	0.6.5	MIT/Apache-2.0	native-tvos
+tokio-rustls	0.26.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+tokio-util	0.7.19	MIT	native-tvos
+tokio-util	0.7.20	MIT	native-usb
+tracing	0.1.44	MIT	modern-pairing-probe,native-tvos,native-usb
+tracing-attributes	0.1.31	MIT	modern-pairing-probe,native-tvos,native-usb
+tracing-core	0.1.36	MIT	modern-pairing-probe,native-tvos,native-usb
+tun-rs	2.8.1	Apache-2.0	native-tvos
+typenum	1.20.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+unicode-ident	1.0.26	(MIT OR Apache-2.0) AND Unicode-3.0	native-tvos
+unicode-ident	1.0.27	(MIT OR Apache-2.0) AND Unicode-3.0	modern-pairing-probe,native-usb
+universal-hash	0.5.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos
+untrusted	0.9.0	ISC	modern-pairing-probe,native-tvos,native-usb
+uuid	1.26.1	Apache-2.0 OR MIT	native-tvos
+uuid	1.29.3	Apache-2.0 OR MIT	modern-pairing-probe
+vcpkg	0.2.15	MIT/Apache-2.0	native-tvos
+version_check	0.9.5	MIT/Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+wasi	0.11.1+wasi-snapshot-preview1	Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+wasip2	1.0.2+wasi-0.2.9	Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT	native-tvos
+wasm-bindgen	0.2.114	MIT OR Apache-2.0	native-tvos
+wasm-bindgen	0.2.130	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+wasm-bindgen-futures	0.4.64	MIT OR Apache-2.0	native-tvos
+wasm-bindgen-macro	0.2.114	MIT OR Apache-2.0	native-tvos
+wasm-bindgen-macro	0.2.130	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+wasm-bindgen-macro-support	0.2.114	MIT OR Apache-2.0	native-tvos
+wasm-bindgen-macro-support	0.2.130	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+wasm-bindgen-shared	0.2.114	MIT OR Apache-2.0	native-tvos
+wasm-bindgen-shared	0.2.130	MIT OR Apache-2.0	modern-pairing-probe,native-usb
+wasmtimer	0.4.3	MIT	native-tvos
+web-sys	0.3.91	MIT OR Apache-2.0	native-tvos
+web-time	1.1.0	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+webpki-roots	1.0.12	CDLA-Permissive-2.0	native-tvos
+widestring	1.2.1	MIT OR Apache-2.0	native-tvos
+windows	0.61.3	MIT OR Apache-2.0	native-tvos
+windows-collections	0.2.0	MIT OR Apache-2.0	native-tvos
+windows-core	0.61.2	MIT OR Apache-2.0	native-tvos
+windows-core	0.62.2	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-future	0.2.1	MIT OR Apache-2.0	native-tvos
+windows-implement	0.60.2	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-interface	0.59.3	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-link	0.1.3	MIT OR Apache-2.0	native-tvos
+windows-link	0.2.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-numerics	0.2.0	MIT OR Apache-2.0	native-tvos
+windows-result	0.3.4	MIT OR Apache-2.0	native-tvos
+windows-result	0.4.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-strings	0.4.2	MIT OR Apache-2.0	native-tvos
+windows-strings	0.5.1	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-sys	0.52.0	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-sys	0.59.0	MIT OR Apache-2.0	native-tvos
+windows-sys	0.60.2	MIT OR Apache-2.0	native-tvos
+windows-sys	0.61.2	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-targets	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows-targets	0.53.5	MIT OR Apache-2.0	native-tvos
+windows-threading	0.1.0	MIT OR Apache-2.0	native-tvos
+windows_aarch64_gnullvm	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows_aarch64_gnullvm	0.53.1	MIT OR Apache-2.0	native-tvos
+windows_aarch64_msvc	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows_aarch64_msvc	0.53.1	MIT OR Apache-2.0	native-tvos
+windows_i686_gnu	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows_i686_gnu	0.53.1	MIT OR Apache-2.0	native-tvos
+windows_i686_gnullvm	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows_i686_gnullvm	0.53.1	MIT OR Apache-2.0	native-tvos
+windows_i686_msvc	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows_i686_msvc	0.53.1	MIT OR Apache-2.0	native-tvos
+windows_x86_64_gnu	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows_x86_64_gnu	0.53.1	MIT OR Apache-2.0	native-tvos
+windows_x86_64_gnullvm	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows_x86_64_gnullvm	0.53.1	MIT OR Apache-2.0	native-tvos
+windows_x86_64_msvc	0.52.6	MIT OR Apache-2.0	modern-pairing-probe,native-tvos,native-usb
+windows_x86_64_msvc	0.53.1	MIT OR Apache-2.0	native-tvos
+winreg	0.55.0	MIT	native-tvos
+wit-bindgen	0.51.0	Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT	native-tvos
+x25519-dalek	2.0.1	BSD-3-Clause	modern-pairing-probe,native-tvos
+x509-cert	0.2.5	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+zerocopy	0.8.59	BSD-2-Clause OR Apache-2.0 OR MIT	native-tvos
+zerocopy	0.8.66	BSD-2-Clause OR Apache-2.0 OR MIT	modern-pairing-probe,native-usb
+zerocopy-derive	0.8.59	BSD-2-Clause OR Apache-2.0 OR MIT	native-tvos
+zerocopy-derive	0.8.66	BSD-2-Clause OR Apache-2.0 OR MIT	modern-pairing-probe,native-usb
+zeroize	1.9.0	Apache-2.0 OR MIT	native-tvos
+zeroize	1.9.2	Apache-2.0 OR MIT	modern-pairing-probe,native-usb
+zeroize_derive	1.5.0	Apache-2.0 OR MIT	modern-pairing-probe,native-tvos,native-usb
+zlib-rs	0.6.8	Zlib	native-tvos
+zlib-rs	0.6.9	Zlib	native-usb
+zmij	1.0.23	MIT	modern-pairing-probe,native-tvos,native-usb
