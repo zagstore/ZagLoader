@@ -141,7 +141,7 @@ Apple's account verification, signing limits and device requirements still apply
 
 **40 languages.** Bundled translations, verified translation updates on every cold start, and new languages without an app update.
 
-**Signed updates on Mac.** Sparkle installs new releases from separate signed feeds for Intel and Apple Silicon.
+**Signed updates on Mac.** Sparkle installs new releases from separate signed feeds for Intel and Apple Silicon. On Windows, Check for Updates verifies a signed feed and the package checksum before offering a new version.
 
 ## Download
 
@@ -163,8 +163,7 @@ The same files, with a combined `SHA256SUMS-1.2.1`, are attached to the [GitHub 
 
 ## Known issues in 1.2.1 (6)
 
-- **Launch at Login (Mac).** The setting is only available when the app is at the old path `/Applications/zLoader.app`. Installed from the DMG, the app is at `/Applications/Zag Loader.app`, so the button stays disabled. Background refresh still works while Zag Loader is running. A fix is planned for a later release.
-- **Update checks (Windows).** Check for Updates reports that it can't check for updates until the Windows update feed is published.
+- **Launch at Login (Mac).** The setting is only available when the app is at the old path `/Applications/zLoader.app`. Installed from the DMG, the app is at `/Applications/Zag Loader.app`, so the button stays disabled. Background refresh still works while Zag Loader is running. A fix is planned for 1.2.2.
 - **Validation.** Native ARM64 CI and package checks passed. Testing on a physical Apple Silicon Mac, and Apple TV signing and installation from Windows, are still outstanding.
 
 <br>
@@ -199,7 +198,7 @@ Discover apps and games, manage sources, sign, install and refresh eligible apps
 
 ## Privacy and your control
 
-Zag Loader uses a secure Apple sign-in prompt, saves signing credentials locally and asks before sharing supported Signing Setup with Zag Store. Its Anisette provider runs on your computer. Usage reporting is optional. On Mac you choose on first launch; on Windows it's on by default and can be turned off in Settings. Website download counts are separate. [Read the privacy details](PRIVACY.md).
+Zag Loader uses a secure Apple sign-in prompt, saves signing credentials locally and asks before sharing supported Signing Setup with Zag Store. Its Anisette provider runs on your computer. Usage reporting is optional. You choose on first launch on Mac and Windows, and nothing is shared unless you agree. Website download counts are separate. [Read the privacy details](PRIVACY.md).
 
 ## Source and documentation
 
@@ -207,8 +206,8 @@ Zag Loader's source and shared installer engine live in [zagstore/ZagStore](http
 
 | | |
 | --- | --- |
-| [1.2.1 macOS corresponding source](https://github.com/zagstore/ZagStore/tree/f620ec3dfadf16688d05b136b3ba269d67cfe915) | Source for both 1.2.1 DMGs, with the ARM64 CI recipe |
-| [1.2.1 Windows corresponding source](https://github.com/zagstore/ZagStore/tree/e32abfcb7458aed033d9b3f2ddd243a5f652da8f) | Source for the Windows installer and portable package, with the release packaging records |
+| [1.2.1 macOS corresponding source](https://github.com/zagstore/ZagStore/tree/d4e76a77820c1398f5b5b8c0ee3383190f5848b6) | Source for both 1.2.1 DMGs, with the ARM64 CI recipe |
+| [1.2.1 Windows corresponding source](https://github.com/zagstore/ZagStore/tree/ccff0391ccde611f2bda008e1ea004a713a5c49b) | Source for the Windows installer and portable package, with the release packaging records |
 | [Native tvOS transport source](https://github.com/zagorskey/IDeviceKit-Zag/tree/d2f04a8165a66439e025835f913d359a63997941) | Pinned source for the Apple TV transport |
 | [1.2.0 source revision](https://github.com/zagstore/ZagStore/tree/2962e8fc3909bcf596f13c3b8568457d26974c84) | Previous release |
 | [Licensing and third-party credits](THIRD-PARTY.md) | Component notices and licensing |

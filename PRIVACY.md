@@ -8,7 +8,7 @@ Zag Loader communicates with Apple services for authentication and provisioning.
 
 **Mac.** On first launch, Zag Loader asks whether to share usage statistics. Nothing is shared unless you agree. You can change the setting through **Analytics Privacy…** in the application's menu.
 
-**Windows.** In Zag Loader 1.2.1, usage statistics are on by default. There is no prompt on first launch. To turn them off, open **Settings** and clear **Share anonymous usage statistics?**. This stops future reports and deletes the queued ones. If sharing is on, the first report is sent about 30 seconds after launch.
+**Windows.** On first launch, Zag Loader asks the same question, with **Share Statistics** and **Don't Share** as equal choices. Nothing is recorded, queued or sent until you choose **Share Statistics**. If you close the question without choosing, you're asked again next time. You can change your choice at any time in **Settings** under **Share anonymous usage statistics?**.
 
 Usage reports contain:
 
@@ -19,8 +19,12 @@ Usage reports contain:
 
 Reports are sent to Zag Store's analytics endpoint over HTTPS. They never contain Apple IDs, passwords, verification codes, hardware device identifiers or pairing files.
 
-Turning sharing off stops future reports and removes any queued ones. Events that were already sent are not deleted. Website download counts and ordinary website requests are separate from this setting.
+Turning sharing off stops future reports and removes any queued ones. Events that were already sent are not deleted. Checking for updates works the same whatever you choose.
+
+## Download and update counts
+
+The Zag Loader website counts downloads of each package (for example the Intel or Apple Silicon DMG, or the Windows installer or portable ZIP) and each version. It also counts how often an automatic update archive is downloaded, by package and version. These counts are kept on the server, are not linked to a client identifier and do not depend on the usage-statistics setting. Update download counts store only the date, package and version, not your IP address.
 
 ## More information
 
-The [1.2.1 macOS source](https://github.com/zagstore/ZagStore/tree/f620ec3dfadf16688d05b136b3ba269d67cfe915) and [1.2.1 Windows source](https://github.com/zagstore/ZagStore/tree/e32abfcb7458aed033d9b3f2ddd243a5f652da8f) include the desktop implementation. See the [Zag Store website](https://zagstore.app/) for the wider ecosystem and [SECURITY.md](SECURITY.md) for private vulnerability reporting.
+The [1.2.1 macOS source](https://github.com/zagstore/ZagStore/tree/d4e76a77820c1398f5b5b8c0ee3383190f5848b6) and [1.2.1 Windows source](https://github.com/zagstore/ZagStore/tree/ccff0391ccde611f2bda008e1ea004a713a5c49b) include the desktop implementation. See the [Zag Store website](https://zagstore.app/) for the wider ecosystem and [SECURITY.md](SECURITY.md) for private vulnerability reporting.
