@@ -46,10 +46,10 @@
 
 **Your device. Your apps.** Zag Loader brings Apple ID signing, device discovery and app installation together in a native desktop companion for **iPhone, iPad and Apple TV**, now on **Windows and Mac**. Install the latest authenticated Zag Store release on your iPhone or iPad, or bring your own compatible IPA.
 
-**New in [1.2.1 (6)](https://github.com/zagstore/ZagLoader/releases/tag/v1.2.1):** Zag Loader for Windows, as an installer and a portable package. Native local Anisette and integrated Apple ID management on both platforms, 40 bundled languages and verified translation updates. [Release notes →](releases/1.2.1.md)
+**New in [1.2.2 (7)](https://github.com/zagstore/ZagLoader/releases/tag/v1.2.2):** Install Zag Store with **Zag Containers** using your Apple ID. Include Zag Containers follows the configuration of a selected Zag Store IPA, and online installs and updates keep your configuration. Optional memory requests for the Containers runtime and Developer Mode preparation. [Release notes →](releases/1.2.2.md)
 
 > [!IMPORTANT]
-> **Choose the Beta release channel and install [Zag Store 1.1.0 Beta 2 (Build 15)](https://github.com/zagstore/zag-store-releases/releases/tag/v1.1.0-beta.2).** Beta 2 brings the streamlined Signing Setup: Zag Loader installs Zag Store and hands over your Apple ID signing identity and the device pairing in one guided flow, and an interrupted setup can be resumed without reinstalling. Select **Beta** in Zag Loader's release channel picker (Stable, Beta, Nightly) before you install.
+> **Choose the Beta release channel and install [Zag Store 1.1.0 Beta 3 (Build 16)](https://github.com/zagstore/zag-store-releases/releases/tag/v1.1.0-beta.3).** Beta 3 adds Zag Containers. Select **Beta** in Zag Loader's release channel picker (Stable, Beta, Nightly), and turn on **Include Zag Containers** if you want it, before you install. Containers needs Developer Mode on the device.
 
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zloader-windows-dark.png">
@@ -156,7 +156,7 @@ Apple's account verification, signing limits and device requirements still apply
 | macOS 13 or later · Intel | [Download DMG](https://zagstore.app/wp-json/zag-analytics/v1/loader/download) | [SHA-256](https://zagloader.zagstore.app/downloads/SHA256SUMS) |
 | Linux | Coming soon | |
 
-The same files, with a combined `SHA256SUMS-1.2.1`, are attached to the [GitHub release](https://github.com/zagstore/ZagLoader/releases/tag/v1.2.1).
+The same files, with a combined `SHA256SUMS-1.2.2`, are attached to the [GitHub release](https://github.com/zagstore/ZagLoader/releases/tag/v1.2.2).
 
 **Windows.** The installer installs for your account only and doesn't need administrator rights. The portable package runs from any folder you extract it to. USB connections need Apple's [Apple Devices app](https://apps.microsoft.com/detail/9np83lwlpz9k).
 
@@ -165,10 +165,11 @@ The same files, with a combined `SHA256SUMS-1.2.1`, are attached to the [GitHub 
 >
 > **The macOS builds are ad-hoc signed and not notarised by Apple.** Verify the DMG's checksum before you open it.
 
-## Known issues in 1.2.1 (6)
+## Known issues in 1.2.2 (7)
 
-- **Launch at Login (Mac).** The setting is only available when the app is at the old path `/Applications/zLoader.app`. Installed from the DMG, the app is at `/Applications/Zag Loader.app`, so the button stays disabled. Background refresh still works while Zag Loader is running. A fix is planned for 1.2.2.
-- **Validation.** Native ARM64 CI and package checks passed. Testing on a physical Apple Silicon Mac, and Apple TV signing and installation from Windows, are still outstanding.
+- **Launch at Login (Mac).** The setting is only available when the app is at the old path `/Applications/zLoader.app`. Installed from the DMG, the app is at `/Applications/Zag Loader.app`, so the button stays disabled. Background refresh still works while Zag Loader is running.
+- **Validation.** Zag Loader 1.2.2 was tested on Intel and Apple Silicon Macs and on Windows. Apple TV signing and installation from Windows have not yet been validated on a physical Apple TV.
+- **Zag VPN** isn't available with an Apple ID, because Apple grants Packet Tunnel only to paid developer profiles.
 
 <br>
 
@@ -210,10 +211,11 @@ Zag Loader's source and shared installer engine live in [zagstore/ZagStore](http
 
 | | |
 | --- | --- |
-| [1.2.1 macOS corresponding source](https://github.com/zagstore/ZagStore/tree/d4e76a77820c1398f5b5b8c0ee3383190f5848b6) | Source for both 1.2.1 DMGs, with the ARM64 CI recipe |
-| [1.2.1 Windows corresponding source](https://github.com/zagstore/ZagStore/tree/ccff0391ccde611f2bda008e1ea004a713a5c49b) | Source for the Windows installer and portable package, with the release packaging records |
+| [1.2.2 macOS corresponding source](https://github.com/zagstore/ZagStore/tree/82a5e0a5adfc445b6edbdee44afa423de063ba9a) | Source for both 1.2.2 DMGs, with the ARM64 CI recipe and packaging script |
+| [1.2.2 Windows corresponding source](https://github.com/zagstore/ZagStore/tree/1c27b68b17acb20ebbb173f84bc8d898cc8023fe) | Source for the Windows installer and portable package, with the notices repack records |
+| [1.2.1 macOS](https://github.com/zagstore/ZagStore/tree/d4e76a77820c1398f5b5b8c0ee3383190f5848b6) and [Windows](https://github.com/zagstore/ZagStore/tree/ccff0391ccde611f2bda008e1ea004a713a5c49b) source | Previous release |
 | [Native tvOS transport source](https://github.com/zagorskey/IDeviceKit-Zag/tree/d2f04a8165a66439e025835f913d359a63997941) | Pinned source for the Apple TV transport |
-| [1.2.0 source revision](https://github.com/zagstore/ZagStore/tree/2962e8fc3909bcf596f13c3b8568457d26974c84) | Previous release |
+| [1.2.0 source revision](https://github.com/zagstore/ZagStore/tree/2962e8fc3909bcf596f13c3b8568457d26974c84) | Earlier release |
 | [Licensing and third-party credits](THIRD-PARTY.md) | Component notices and licensing |
 | [Support](SUPPORT.md) | Help and issue reporting |
 | [Security](SECURITY.md) | Private vulnerability reporting |
